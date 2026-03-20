@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+}
+img{
+    margin-top: 2%;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: solid rgba(0, 0, 0, 0.194) 2px;
+}
+.principal{
+    max-width: 500px;
+    width: 90%;
+    background-color: #2F4F4F;
+    padding: 40px;
+    margin: 20px auto;
+    border-radius: 5px;
+    
+}
+.link{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    margin-right: 250px;
+    padding: 5px;
+    border-radius: 5px;
+}
+/* Lista Meu Hobbos */
+.link1{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    margin-right: 250px;
+    padding: 3px;
+    border-radius: 5px;
+}
+    
+.link2{
+    padding: 5px;
+    margin-top: 10px;
+    width: 32%;
+    border-radius: 5px;
+}
+
+
+.sobre-min{
+    padding-right: 50px;
+}
+.TextGmail{
+    padding: 2px;
+    font-size: 10px;
+}
+
+/* .Contatos{  
+    width: 5px;
+    margin-right: 500px;
+} */
+
+
+
+/* Meus Projetos no GitHub  */
+.GitHab-Projetos{
+    width: 20%;
+    background-color: rgba(0, 0, 0, 0.689);
+    color: white;
+    gap: 5%;
+    
+}
+
+.TerceiroTexto{
+    margin-right: 5px;
+}
+
+.spaco{
+    margin: 10px;
+}
+
+h1{
+    background-color: #5F9EA0;
+    border-radius: 50px;
+    margin-left: 15px;
+    padding: 10px;   
+    font-size: 30px;      
+}
+
+h2{
+    margin-top: 20px;
+    font-size: 15px;
+    padding: 5px;
+    margin-right: 300px;
+    color: #48D1CC;
+    
+}
+
+p{
+    
+    width: 480px;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: white;
+
+   
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    /* max-width: 300px;
+    margin: 20px auto;
+    text-align: center; */
+}
+li{
+    margin: 10px 0;
+    font-size: 12px;
+
+}
+a{
+    display: flex;
+    text-decoration: none; /* Tira decoração da Tag  neste caso a tag "a" */ 
+    color: inherit; /* Muda  a cor do texto do Link */ 
+    background: rgba(0, 0, 0, 0.21);
+    width: 25%;
+    padding: 5px;
+}
+hr{
+    margin-top: 5px;
+    border-color: #cccccc92;
+}
+button{
+    margin-top: 5px ;
+    padding: 2px;
+}
+
+button a i {
+    margin-right: 5px;
+}
